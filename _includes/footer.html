@@ -1,0 +1,39 @@
+<footer class="rodape">
+  <div class="rodape__in">
+    <div class="rodape__marca">
+      <img src="{{ '/assets/img/logo-sanmarine.svg' | relative_url }}" alt="SanMarine Aquicultura e Meio Ambiente" width="220" height="53">
+      <p>Consultoria ambiental e aquicultura no Litoral Sul de São Paulo, desde 2017.<br>{{ site.contato.endereco }}</p>
+    </div>
+    <div>
+      <h2 class="rodape__tit">Fale com a gente</h2>
+      {% include contato-botoes.html %}
+    </div>
+    <nav class="rodape__links" aria-label="Institucional">
+      <h2 class="rodape__tit">Institucional</h2>
+      <a href="{{ '/sobre/' | relative_url }}">Sobre a SanMarine</a>
+      <a href="{{ '/privacidade/' | relative_url }}">Privacidade e LGPD</a>
+      <a href="{{ '/termos/' | relative_url }}">Termos de uso</a>
+      <a href="{{ '/cookies/' | relative_url }}">Política de cookies</a>
+      <button type="button" class="link-btn" data-abrir-cookies>Preferências de cookies</button>
+    </nav>
+  </div>
+  <p class="rodape__copy">© {{ 'now' | date: '%Y' }} SanMarine Ambiental. Textos e ilustrações deste site são da SanMarine; para reproduzir, cite a fonte com link.</p>
+</footer>
+
+<div class="cookies" role="dialog" aria-modal="false" aria-labelledby="cookies-tit" hidden>
+  <div class="cookies__in">
+    <h2 id="cookies-tit">Cookies e anúncios</h2>
+    <p>Usamos um cookie essencial para lembrar sua escolha. Com sua permissão, o Google também usa cookies para mostrar anúncios que mantêm este blog gratuito. Detalhes na <a href="{{ '/cookies/' | relative_url }}">política de cookies</a>.</p>
+    <div class="cookies__opcoes" hidden>
+      <label class="chave"><input type="checkbox" checked disabled> Essenciais (sempre ativos)</label>
+      <label class="chave"><input type="checkbox" id="ck-anuncios"> Anúncios personalizados</label>
+      <label class="chave"><input type="checkbox" id="ck-medicao"> Medição de audiência</label>
+    </div>
+    <div class="cookies__acoes">
+      <button type="button" class="btn btn--verde" data-ck="aceitar">Aceitar todos</button>
+      <button type="button" class="btn btn--linha" data-ck="recusar">Só os essenciais</button>
+      <button type="button" class="btn btn--texto" data-ck="escolher">Escolher</button>
+      <button type="button" class="btn btn--verde" data-ck="salvar" hidden>Salvar escolha</button>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,6 @@
+{% if site.adsense_client != "" %}
+<aside class="anuncio" aria-label="Publicidade">
+  <span class="anuncio__rot">Publicidade</span>
+  <ins class="adsbygoogle" style="display:block" data-ad-client="{{ site.adsense_client }}" data-ad-format="{{ include.formato | default: 'auto' }}" data-full-width-responsive="true"{% if include.slot %} data-ad-slot="{{ include.slot }}"{% endif %}></ins>
+</aside>
+{% endif %}

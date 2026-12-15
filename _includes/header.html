@@ -1,0 +1,16 @@
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+  <div class="topo__in">
+    <a class="marca" href="{{ '/' | relative_url }}" aria-label="SanMarine Ambiental, página inicial">
+      <img src="{{ '/assets/img/marca.svg' | relative_url }}" alt="" width="40" height="40">
+      <span class="marca__nome">SanMarine<small>Ambiental</small></span>
+    </a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" class="menu" aria-label="Principal">
+      <a href="{{ '/blog/' | relative_url }}"{% if page.url contains '/blog/' %} aria-current="page"{% endif %}>Artigos</a>
+      <a href="{{ '/#servicos' | relative_url }}">Serviços</a>
+      <a href="{{ '/sobre/' | relative_url }}"{% if page.url == '/sobre/' %} aria-current="page"{% endif %}>Sobre</a>
+      <a class="menu__cta" href="https://wa.me/{{ site.contato.whatsapp }}?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20SanMarine" target="_blank" rel="noopener">Falar no WhatsApp</a>
+    </nav>
+  </div>
+</header>

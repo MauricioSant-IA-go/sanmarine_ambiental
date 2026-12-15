@@ -1,0 +1,60 @@
+# Configuração do site SanMarine Ambiental (Jekyll, publicado pelo GitHub Pages)
+title: SanMarine Ambiental
+tagline: Meio ambiente explicado com desenhos
+description: >-
+  Blog da SanMarine Ambiental, de Ilha Comprida/SP: aquaponia, hortas, ideias
+  sustentáveis e infográficos que explicam ambientes, APPs, vegetação e o
+  licenciamento ambiental de um jeito simples.
+lang: pt_BR
+url: "https://mauriciosant-ia-go.github.io"
+baseurl: "/sanmarine_ambiental"
+permalink: /blog/:title/
+timezone: America/Sao_Paulo
+markdown: kramdown
+kramdown:
+  input: GFM
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
+exclude:
+  - README.md
+  - LEIA-ME-ADSENSE.md
+
+logo: /assets/img/logo-sanmarine.svg
+social:
+  name: SanMarine Ambiental
+  links:
+    - https://www.facebook.com/p/SanMarine-Ambiental-61583922724568/
+
+# ---- AdSense ----
+# Quando a conta for aprovada, cole aqui o ID do editor (ex.: "ca-pub-1234567890123456").
+# Enquanto estiver vazio, nenhum anúncio e nenhum script do Google é carregado.
+adsense_client: ""
+
+# ---- Contatos (aparecem como botões, sem URL visível) ----
+contato:
+  email: sanmarineambiental@gmail.com
+  whatsapp: "5513981669918"
+  whatsapp_legivel: "(13) 98166-9918"
+  facebook: https://www.facebook.com/p/SanMarine-Ambiental-61583922724568/
+  endereco: "Rua Cuiabá, 37, Balneário Adriana, Ilha Comprida/SP, 11925-000"
+
+responsavel:
+  nome: Maurício de Queiroz Santiago
+  registro: CRBio 35.116/01-D
+
+# ---- Parceiros ----
+# Preencha "url" com o endereço do site de cada parceiro. Sem url, o cartão aparece sem botão.
+parceiros:
+  - nome: MKT Digital
+    texto: Marketing digital e automações com IA para pequenos negócios que querem vender mais pela internet.
+    botao: Conhecer a MKT Digital
+    url: ""
+  - nome: BR Mariners
+    texto: Loja on-line com produtos para quem vive o mar, a pesca e a vida no litoral.
+    botao: Visitar a BR Mariners
+    url: ""
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }

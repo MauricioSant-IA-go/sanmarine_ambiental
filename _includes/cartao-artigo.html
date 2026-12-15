@@ -1,0 +1,9 @@
+{% assign p = include.post %}
+<li class="cartao">
+  <a href="{{ p.url | relative_url }}">
+    <img class="cartao__img" src="{{ p.image | relative_url }}" alt="" width="480" height="300" loading="lazy">
+    <span class="cartao__cat">{{ p.categoria }}</span>
+    <span class="cartao__tit">{{ p.title }}</span>
+    <span class="cartao__txt">{{ p.description }}</span>
+  </a>
+</li>

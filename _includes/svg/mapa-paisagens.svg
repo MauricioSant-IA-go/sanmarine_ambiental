@@ -1,0 +1,65 @@
+<svg viewBox="0 0 1000 660" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="mp-t mp-d">
+<title id="mp-t">Mapa ilustrado das paisagens e formas do relevo</title>
+<desc id="mp-d">Montanhas, vale, planalto com cachoeira, lago, rio, planície, floresta, delta com manguezal, baía, península, praia, dunas, lagoa costeira, falésia, ilha e arquipélago, com pontos que abrem a explicação de cada termo.</desc>
+<defs><pattern id="mp-onda" width="40" height="16" patternUnits="userSpaceOnUse"><path d="M0 8q10-6 20 0t20 0" stroke="#8BBBD8" stroke-width="2" fill="none"/></pattern></defs>
+<rect width="1000" height="660" fill="#3F86B5"/>
+<rect width="1000" height="660" fill="url(#mp-onda)" opacity=".5"/>
+<!-- continente -->
+<path d="M0 0H1000V520C960 526 900 536 860 530C800 520 760 540 700 548C640 554 560 556 500 552C460 550 440 556 420 560C380 540 340 500 290 500C240 500 200 520 180 540C170 580 170 620 140 632C110 640 90 620 88 590C86 560 70 530 0 525Z" fill="#A9C77E"/>
+<!-- praia e dunas -->
+<path d="M500 542C560 546 640 544 700 538C760 530 800 512 860 520" stroke="#EADFC2" stroke-width="18" fill="none" stroke-linecap="round"/>
+<g fill="#E2CD98"><ellipse cx="650" cy="518" rx="40" ry="12"/><ellipse cx="712" cy="512" rx="34" ry="11"/></g>
+<!-- falésia -->
+<path d="M860 528c20 10 40 14 60 10 30-6 50-14 80-18v40c-30 4-50 12-80 18-20 4-40 0-60-10z" fill="#B07A4A"/>
+<path d="M860 528c20 10 40 14 60 10 30-6 50-14 80-18" stroke="#8A5A33" stroke-width="4" fill="none"/>
+<!-- lagoa costeira -->
+<ellipse cx="770" cy="480" rx="44" ry="20" fill="#5DA0CB"/>
+<!-- planalto -->
+<path d="M640 70h300l20 130H620z" fill="#C79A60"/>
+<path d="M620 200h340l-10 24H630z" fill="#9C7347"/>
+<path d="M660 100h240M650 140h280" stroke="#B5884F" stroke-width="3"/>
+<!-- cachoeira -->
+<path d="M700 200v40" stroke="#DDEFF8" stroke-width="10"/>
+<path d="M700 200v40" stroke="#5DA0CB" stroke-width="4" class="fluxo"/>
+<!-- lago -->
+<ellipse cx="690" cy="285" rx="60" ry="36" fill="#5DA0CB"/>
+<!-- montanhas -->
+<g><path d="M60 230 170 50l110 180z" fill="#8A9A86"/><path d="M140 100l30-50 30 50-16-6-14 12-12-12z" fill="#fff"/>
+<path d="M220 240 330 80l120 160z" fill="#7B8C77"/><path d="M300 124l30-44 32 44-16-6-14 10-14-10z" fill="#fff"/>
+<path d="M380 240l90-120 90 120z" fill="#93A38E"/></g>
+<!-- vale -->
+<path d="M240 240c30 30 60 40 90 40s50-10 70-40" fill="#93B866"/>
+<!-- rio -->
+<path d="M330 250c-10 40 30 60 20 100s-60 50-40 100 90 40 110 70c10 14 0 30-10 40M690 320c-20 40-80 50-150 60s-150 30-190 40" stroke="#5DA0CB" stroke-width="9" fill="none" stroke-linecap="round"/>
+<path d="M330 250c-10 40 30 60 20 100s-60 50-40 100 90 40 110 70" stroke="#BFDDEB" stroke-width="3" fill="none" class="fluxo"/>
+<!-- delta e mangue -->
+<path d="M420 560l-30 40M420 560l0 46M420 560l30 40" stroke="#5DA0CB" stroke-width="6" stroke-linecap="round"/>
+<g fill="#3F7A4A"><circle cx="384" cy="586" r="10"/><circle cx="404" cy="600" r="9"/><circle cx="440" cy="596" r="10"/><circle cx="456" cy="584" r="8"/></g>
+<!-- planície -->
+<g stroke="#C7DB9E" stroke-width="3"><path d="M480 430h120M470 445h140M490 460h110"/></g>
+<!-- floresta -->
+<g fill="#4F7A34"><circle cx="120" cy="320" r="18"/><circle cx="150" cy="300" r="20"/><circle cx="170" cy="335" r="18"/><circle cx="200" cy="310" r="16"/><circle cx="105" cy="350" r="15"/><circle cx="140" cy="360" r="17"/><circle cx="185" cy="365" r="14"/></g>
+<!-- ilha e arquipélago -->
+<g><ellipse cx="610" cy="620" rx="44" ry="18" fill="#EADFC2"/><ellipse cx="610" cy="616" rx="32" ry="12" fill="#A9C77E"/>
+<ellipse cx="820" cy="620" rx="18" ry="9" fill="#A9C77E"/><ellipse cx="860" cy="604" rx="14" ry="8" fill="#A9C77E"/><ellipse cx="895" cy="626" rx="20" ry="9" fill="#A9C77E"/><ellipse cx="935" cy="608" rx="12" ry="7" fill="#A9C77E"/></g>
+<!-- pontos clicáveis -->
+<g font-family="Bricolage Grotesque, system-ui, sans-serif" font-size="16" font-weight="700" fill="#1F2A18">
+<g class="hot" data-termo="montanha" tabindex="0" role="button" aria-label="Montanha"><circle cx="330" cy="170" r="11" fill="#fff" stroke="#2E4A1F" stroke-width="3"/><text x="346" y="176">Montanha</text></g>
+<g class="hot" data-termo="vale" tabindex="0" role="button" aria-label="Vale"><circle cx="270" cy="262" r="11" fill="#fff" stroke="#2E4A1F" stroke-width="3"/><text x="214" y="294">Vale</text></g>
+<g class="hot" data-termo="planalto" tabindex="0" role="button" aria-label="Planalto"><circle cx="800" cy="120" r="11" fill="#fff" stroke="#2E4A1F" stroke-width="3"/><text x="816" y="126">Planalto</text></g>
+<g class="hot" data-termo="cachoeira" tabindex="0" role="button" aria-label="Cachoeira"><circle cx="720" cy="226" r="11" fill="#fff" stroke="#2E4A1F" stroke-width="3"/><text x="736" y="248">Cachoeira</text></g>
+<g class="hot" data-termo="lago" tabindex="0" role="button" aria-label="Lago"><circle cx="690" cy="285" r="11" fill="#fff" stroke="#2E4A1F" stroke-width="3"/><text x="760" y="292">Lago</text></g>
+<g class="hot" data-termo="rio" tabindex="0" role="button" aria-label="Rio"><circle cx="350" cy="350" r="11" fill="#fff" stroke="#2E4A1F" stroke-width="3"/><text x="366" y="356">Rio</text></g>
+<g class="hot" data-termo="floresta" tabindex="0" role="button" aria-label="Floresta"><circle cx="150" cy="300" r="11" fill="#fff" stroke="#2E4A1F" stroke-width="3"/><text x="70" y="404">Floresta</text></g>
+<g class="hot" data-termo="planicie" tabindex="0" role="button" aria-label="Planície"><circle cx="540" cy="445" r="11" fill="#fff" stroke="#2E4A1F" stroke-width="3"/><text x="510" y="420">Planície</text></g>
+<g class="hot" data-termo="delta" tabindex="0" role="button" aria-label="Delta e estuário"><circle cx="420" cy="560" r="11" fill="#fff" stroke="#2E4A1F" stroke-width="3"/><text x="430" y="630" fill="#fff">Delta e mangue</text></g>
+<g class="hot" data-termo="baia" tabindex="0" role="button" aria-label="Baía"><circle cx="280" cy="536" r="11" fill="#fff" stroke="#2E4A1F" stroke-width="3"/><text x="262" y="572" fill="#fff">Baía</text></g>
+<g class="hot" data-termo="peninsula" tabindex="0" role="button" aria-label="Península"><circle cx="128" cy="600" r="11" fill="#fff" stroke="#2E4A1F" stroke-width="3"/><text x="150" y="646" fill="#fff">Península</text></g>
+<g class="hot" data-termo="praia" tabindex="0" role="button" aria-label="Praia"><circle cx="590" cy="544" r="11" fill="#fff" stroke="#2E4A1F" stroke-width="3"/><text x="570" y="584" fill="#fff">Praia</text></g>
+<g class="hot" data-termo="duna" tabindex="0" role="button" aria-label="Dunas"><circle cx="660" cy="514" r="11" fill="#fff" stroke="#2E4A1F" stroke-width="3"/><text x="620" y="494">Dunas</text></g>
+<g class="hot" data-termo="lagoa" tabindex="0" role="button" aria-label="Lagoa costeira"><circle cx="770" cy="480" r="11" fill="#fff" stroke="#2E4A1F" stroke-width="3"/><text x="738" y="452">Lagoa</text></g>
+<g class="hot" data-termo="falesia" tabindex="0" role="button" aria-label="Falésia"><circle cx="930" cy="532" r="11" fill="#fff" stroke="#2E4A1F" stroke-width="3"/><text x="900" y="580" fill="#fff">Falésia</text></g>
+<g class="hot" data-termo="ilha" tabindex="0" role="button" aria-label="Ilha"><circle cx="610" cy="616" r="11" fill="#fff" stroke="#2E4A1F" stroke-width="3"/><text x="664" y="624" fill="#fff">Ilha</text></g>
+<g class="hot" data-termo="arquipelago" tabindex="0" role="button" aria-label="Arquipélago"><circle cx="860" cy="604" r="11" fill="#fff" stroke="#2E4A1F" stroke-width="3"/><text x="800" y="650" fill="#fff">Arquipélago</text></g>
+</g>
+</svg>

@@ -1,0 +1,17 @@
+---
+layout: default
+title: Artigos
+description: "Todos os artigos e infográficos da SanMarine Ambiental: aquaponia e hortas, ambientes e ecologia, legislação ambiental e licenciamento."
+---
+<section class="secao">
+  <h1>Artigos</h1>
+  <p class="artigo__linha" style="max-width:56ch">Explicações desenhadas sobre a natureza do litoral, cultivo sustentável e as regras ambientais que valem para o seu terreno.</p>
+  {% assign grupos = site.posts | group_by: "categoria" | sort: "name" %}
+  {% for g in grupos %}
+  <h2 id="{{ g.name | slugify }}" style="margin-top:2.6rem">{{ g.name }}</h2>
+  <ul class="lista-artigos">
+    {% for p in g.items %}{% include cartao-artigo.html post=p %}{% endfor %}
+  </ul>
+  {% if forloop.first %}{% include anuncio.html %}{% endif %}
+  {% endfor %}
+</section>
