@@ -122,6 +122,34 @@ a { color: inherit; text-decoration: none; }
 .service { text-align: center; }
 .service-icon { font-size: 2.2rem; margin-bottom: 10px; }
 
+/* Gallery */
+.gallery-intro {
+  text-align: center;
+  max-width: 680px;
+  margin: -20px auto 36px;
+  color: var(--muted);
+}
+.gallery {
+  column-count: 3;
+  column-gap: 18px;
+}
+@media (max-width: 900px) { .gallery { column-count: 2; } }
+@media (max-width: 560px) { .gallery { column-count: 1; } }
+.gallery-item {
+  margin: 0 0 18px;
+  break-inside: avoid;
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(11,61,92,0.1);
+  background: var(--card);
+}
+.gallery-item img { width: 100%; display: block; }
+.gallery-item figcaption {
+  padding: 10px 14px;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
 /* Contact */
 .contact-grid {
   display: grid;
