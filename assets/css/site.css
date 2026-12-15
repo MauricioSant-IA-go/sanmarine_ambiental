@@ -94,12 +94,6 @@ p{margin:0 0 1.1em}
 .servicos li{margin-bottom:.35em}
 @media (max-width:760px){.servicos{grid-template-columns:1fr}}
 
-/* Galeria */
-.galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:.8rem;margin:0}
-.galeria figure{margin:0}
-.galeria img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block}
-.galeria figcaption{font-size:.88rem;color:var(--suave);margin-top:.3rem}
-
 /* Parceiros */
 .parceiros{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem}
 .parceiro{border:2px solid rgba(255,255,255,.25);border-radius:16px;padding:1.6rem}
