@@ -186,3 +186,111 @@ table.hours tr td:first-child { font-weight: 600; color: var(--ink); }
   gap: 12px;
 }
 .footer-copy { opacity: 0.8; }
+
+/* ===== Blog ===== */
+.blog-hero {
+  background: linear-gradient(135deg, var(--green), var(--blue) 70%);
+  color: #fff;
+  text-align: center;
+  padding: 56px 24px 64px;
+}
+.blog-hero h1 { font-size: clamp(1.6rem, 3.6vw, 2.4rem); margin: 0 0 10px; }
+.blog-hero p { opacity: 0.95; max-width: 640px; margin: 0 auto; }
+
+.blog-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 26px;
+}
+@media (max-width: 900px) { .blog-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .blog-grid { grid-template-columns: 1fr; } }
+
+.post-card {
+  background: var(--card);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(11,61,92,0.08);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.15s ease;
+}
+.post-card:hover { transform: translateY(-4px); }
+.post-card .post-thumb {
+  height: 170px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+  background: linear-gradient(135deg, var(--blue-light), var(--green-light));
+}
+.post-card .post-thumb img { width: 100%; height: 100%; object-fit: cover; }
+.post-card .post-body { padding: 20px 22px 24px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+.post-tag {
+  align-self: flex-start;
+  background: #eaf6ee;
+  color: var(--green);
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+.post-card h3 { margin: 4px 0 0; color: var(--blue-deep); font-size: 1.1rem; }
+.post-card p { color: var(--muted); font-size: 0.92rem; margin: 0; flex: 1; }
+.post-card .read-more { font-weight: 700; color: var(--blue); margin-top: 4px; }
+
+/* Single post */
+.post-hero {
+  background: linear-gradient(135deg, var(--blue-deep), var(--green) 85%);
+  color: #fff;
+  padding: 48px 24px 56px;
+  text-align: center;
+}
+.post-hero .post-tag { background: rgba(255,255,255,0.18); color: #fff; }
+.post-hero h1 { font-size: clamp(1.5rem, 3.4vw, 2.2rem); margin: 14px 0 6px; }
+.post-hero .post-meta { opacity: 0.9; font-size: 0.9rem; }
+
+.post-article { max-width: 760px; margin: 0 auto; padding: 48px 24px; }
+.post-article h2 { color: var(--blue-deep); margin-top: 40px; }
+.post-article p { color: var(--ink); }
+.post-article ul { color: var(--ink); line-height: 1.8; }
+.post-article .lead { font-size: 1.12rem; color: var(--muted); }
+
+.infographic {
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: 0 6px 18px rgba(11,61,92,0.08);
+  padding: 20px;
+  margin: 28px 0;
+  text-align: center;
+}
+.infographic svg { max-width: 100%; height: auto; }
+.infographic figcaption { margin-top: 10px; font-size: 0.85rem; color: var(--muted); }
+
+.cta-box {
+  background: var(--bg);
+  border: 2px dashed var(--blue-light);
+  border-radius: var(--radius);
+  padding: 24px;
+  text-align: center;
+  margin: 36px 0;
+}
+.cta-box p { margin: 0 0 14px; color: var(--ink); font-weight: 600; }
+
+.post-nav-back { display: inline-block; margin-top: 12px; font-weight: 600; color: #fff; opacity: 0.9; }
+.post-nav-back:hover { opacity: 1; }
+
+/* flow animation for aquaponics diagram */
+@keyframes flowdash {
+  to { stroke-dashoffset: -40; }
+}
+.flow-path {
+  stroke-dasharray: 6 6;
+  animation: flowdash 1.6s linear infinite;
+}
+@keyframes pulse {
+  0%, 100% { r: 5; opacity: 1; }
+  50% { r: 7; opacity: 0.6; }
+}
+.flow-dot { animation: pulse 1.6s ease-in-out infinite; }
