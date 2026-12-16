@@ -1,7 +1,7 @@
 /* SanMarine Ambiental — folha de estilo do blog */
 :root{
-  --tinta:#1F2A18; --mata:#2E4A1F; --oliva:#728F4C; --oliva-esc:#547726;
-  --lavanda:#718AFF; --lavanda-esc:#3B50C4; --mar:#2D6E9E; --mar-claro:#BFDDEB;
+  --tinta:#1F2A18; --mata:#2E4A1F; --oliva:#7BB53A; --oliva-esc:#3F7A1C;
+  --lavanda:#2BB3CF; --lavanda-esc:#1F6FA8; --mar:#2D6E9E; --mar-claro:#BFDDEB;
   --areia:#EADFC2; --fundo:#F5F7F0; --papel:#FFFFFF; --linha:#D9DFCF; --suave:#55604C;
   --f-tit:"Bricolage Grotesque",system-ui,sans-serif;
   --f-txt:"Literata",Georgia,serif;
@@ -70,7 +70,7 @@ p{margin:0 0 1.1em}
 .faixa{background:var(--papel);border-block:1px solid var(--linha)}
 .faixa--mata{background:var(--mata);color:#EEF3E6}
 .faixa--mata h2,.faixa--mata h3{color:#fff}
-.faixa--mata a:not(.btn){color:#C9D3FF}
+.faixa--mata a:not(.btn){color:#BFEAF3}
 
 /* Cartões de artigo */
 .lista-artigos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:2.2rem 1.6rem}
@@ -114,7 +114,7 @@ p{margin:0 0 1.1em}
 .texto table{width:100%;border-collapse:collapse;font-size:.95rem;margin:1.2em 0}
 .texto th,.texto td{text-align:left;padding:.55em .6em;border-bottom:1px solid var(--linha);vertical-align:top}
 .texto th{font-family:var(--f-tit);color:var(--mata);border-bottom:2px solid var(--oliva)}
-.texto blockquote{margin:1.5em 0;padding:1em 1.2em;border-left:4px solid var(--lavanda);background:#EEF0FF;border-radius:0 10px 10px 0}
+.texto blockquote{margin:1.5em 0;padding:1em 1.2em;border-left:4px solid var(--lavanda);background:#E6F6FA;border-radius:0 10px 10px 0}
 .texto blockquote p:last-child{margin:0}
 .info{margin-inline:calc((var(--medida) - min(96vw,1040px))/2)}
 .info svg{display:block;width:100%;height:auto;background:var(--papel);border-radius:16px;border:1px solid var(--linha)}
@@ -148,7 +148,7 @@ p{margin:0 0 1.1em}
 .glossario{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:.4rem 1.4rem;padding:0;list-style:none}
 .glossario li{padding:.5em 0;border-bottom:1px solid var(--linha)}
 .glossario b{font-family:var(--f-tit);color:var(--mata)}
-.glossario li.ativo{background:#EEF0FF;border-radius:8px;padding-inline:.5em}
+.glossario li.ativo{background:#E6F6FA;border-radius:8px;padding-inline:.5em}
 .hot{cursor:pointer}
 .hot:hover circle,.hot:focus circle,.hot.ativo circle{fill:var(--lavanda);stroke:#fff}
 
@@ -241,3 +241,4 @@ p{margin:0 0 1.1em}
   .js .info.revela svg{clip-path:none}
   .viagem__passos li{opacity:1}
 }
+.faixa--mata .secao__topo p{color:#C8D4BC}
