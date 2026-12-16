@@ -105,4 +105,62 @@
     h.addEventListener("click", ativa);
     h.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); ativa(); } });
   });
+  // ---------- Animações de rolagem ----------
+  var semMov = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  document.documentElement.classList.add("js");
+
+  // Revelar elementos ao entrar na tela
+  var alvos = document.querySelectorAll(".secao__topo, .cartao, .servicos > div, .parceiro, .info, .caixa, .passos > li, .texto > h2, .texto > table, .regua, .cta-servico, .glossario li, .pagina__topo, .artigo__topo");
+  if ("IntersectionObserver" in window && !semMov) {
+    var vistos = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("visivel"); vistos.unobserve(e.target); } });
+    }, { rootMargin: "0px 0px -12% 0px", threshold: 0.08 });
+    alvos.forEach(function (el) {
+      el.classList.add("revela");
+      if (el.classList.contains("cartao") || el.parentElement.classList.contains("glossario") || el.parentElement.classList.contains("passos") || el.parentElement.classList.contains("servicos") || el.classList.contains("parceiro")) {
+        var irmaos = Array.prototype.indexOf.call(el.parentElement.children, el);
+        el.style.setProperty("--atraso", (irmaos % 6) * 0.09 + "s");
+      }
+      vistos.observe(el);
+    });
+  }
+
+  // Parallax do desenho do topo e barra de leitura dos artigos
+  var camadas = document.querySelectorAll(".hero .px"), heroTxt = document.querySelector(".hero__txt");
+  var barra = null;
+  if (document.querySelector(".artigo")) { barra = document.createElement("div"); barra.className = "barra-leitura"; document.body.appendChild(barra); }
+  var viagem = document.querySelector(".viagem");
+  var caminho = document.getElementById("vg-caminho"), rastro = document.getElementById("vg-rastro"), gota = document.getElementById("vg-gota");
+  var passos = viagem ? viagem.querySelectorAll("li[data-passo]") : [];
+  var total = caminho ? caminho.getTotalLength() : 0;
+  if (rastro) { rastro.style.strokeDasharray = total; rastro.style.strokeDashoffset = total; }
+  var ANCORAS = [0, 0.1, 0.17, 0.3, 0.41, 0.53, 1];
+  var pedido = false;
+  function quadro() {
+    pedido = false;
+    var y = window.scrollY, h = window.innerHeight;
+    if (!semMov) {
+      camadas.forEach(function (c) { c.style.transform = "translateY(" + (y * parseFloat(c.getAttribute("data-px"))) + "px)"; });
+      if (heroTxt && y < h) { heroTxt.style.opacity = Math.max(0, 1 - y / (h * 0.7)); heroTxt.style.transform = "translateY(" + y * 0.25 + "px)"; }
+    }
+    if (barra) {
+      var art = document.querySelector(".artigo"), r = art.getBoundingClientRect();
+      var p = Math.min(1, Math.max(0, -r.top / (r.height - h)));
+      barra.style.transform = "scaleX(" + p + ")";
+    }
+    if (viagem && caminho) {
+      var lista = viagem.querySelector("ol").getBoundingClientRect();
+      var prog = Math.min(1, Math.max(0, (h * 0.55 - lista.top) / lista.height));
+      var k = Math.min(5, Math.floor(prog * 6)), frac = prog * 6 - k;
+      var t = ANCORAS[k] + (ANCORAS[k + 1] - ANCORAS[k]) * frac;
+      var pt = caminho.getPointAtLength(t * total);
+      gota.setAttribute("transform", "translate(" + pt.x + " " + pt.y + ")");
+      rastro.style.strokeDashoffset = total * (1 - t);
+      passos.forEach(function (li, i) { li.classList.toggle("ativo", i === k); });
+    }
+  }
+  function agenda() { if (!pedido) { pedido = true; requestAnimationFrame(quadro); } }
+  window.addEventListener("scroll", agenda, { passive: true });
+  window.addEventListener("resize", agenda);
+  quadro();
 })();

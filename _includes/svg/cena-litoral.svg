@@ -13,15 +13,19 @@
 </defs>
 <!-- céu -->
 <rect width="1600" height="560" fill="#E4F2F6"/>
+<g class="px" data-px="0.2">
 <circle cx="250" cy="95" r="46" fill="#F6D266"/>
 <circle cx="250" cy="95" r="62" fill="#F6D266" opacity=".25"/>
+</g><g class="px" data-px="0.08">
 <!-- serra ao fundo -->
 <path d="M1020 330 1150 170l70 60 90-140 110 120 60-50 120 130v110H1020z" fill="url(#c-serra)"/>
 <path d="M1310 90l34 38-20-4-14 18-10-20-18 6z" fill="#E9F1E3" opacity=".7"/>
+</g><g class="px" data-px="0.14">
 <!-- nuvens -->
 <g class="nuvem"><g fill="#fff"><ellipse cx="760" cy="95" rx="70" ry="26"/><ellipse cx="805" cy="78" rx="48" ry="30"/><ellipse cx="720" cy="84" rx="36" ry="22"/></g></g>
 <g class="nuvem" style="animation-duration:55s"><g fill="#fff"><ellipse cx="1380" cy="70" rx="80" ry="28"/><ellipse cx="1425" cy="52" rx="52" ry="30"/><ellipse cx="1335" cy="60" rx="40" ry="22"/></g>
   <g stroke="#7FB2D3" stroke-width="3" stroke-linecap="round"><path class="chuva" d="M1340 105l-14 60M1370 108l-14 60M1400 106l-14 60M1430 104l-14 60M1460 100l-14 60"/></g></g>
+</g>
 <!-- evaporação -->
 <g stroke="#8BBBD8" stroke-width="3" fill="none" stroke-linecap="round">
   <path class="sobe" d="M120 270c-8-14 8-24 0-38s8-24 0-38"/>
@@ -41,6 +45,7 @@
 <path d="M1170 318h430v34h-430c10-12 10-22 0-34z" fill="#5DA0CB"/>
 <path d="M1200 334h300" stroke="#BFDDEB" stroke-width="3" class="fluxo" fill="none"/>
 <path d="M455 318c30-4 60-8 92-14" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" opacity=".85"/>
+<g class="px" data-px="-0.05">
 <!-- vegetação de dunas -->
 <g><use href="#c-tufo" x="590" y="282" width="34" height="22"/><use href="#c-tufo" x="628" y="252" width="30" height="20"/><use href="#c-tufo" x="672" y="258" width="34" height="22"/><use href="#c-tufo" x="712" y="282" width="28" height="18"/></g>
 <!-- restinga arbustiva -->
@@ -54,13 +59,14 @@
 <use href="#c-mangue" x="1190" y="258" width="88" height="96"/>
 <use href="#c-mangue" x="1268" y="266" width="80" height="88"/>
 <use href="#c-mangue" x="1340" y="260" width="84" height="92"/>
+</g>
 <!-- garça -->
 <g transform="translate(1470 290)"><path d="M0 0c6-14 18-16 22-10 2 4-2 8-8 10l-2 16" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/><ellipse cx="4" cy="20" rx="14" ry="8" fill="#fff"/><path d="M0 26v18M8 26v18" stroke="#555" stroke-width="2"/><path d="M22-10l10 2" stroke="#E2A93B" stroke-width="3"/></g>
 <!-- peixes no mar -->
 <g class="peixe"><path d="M120 380c14-10 30-10 40 0-10 10-26 10-40 0zm40 0 10-8v16z" fill="#F2B544"/></g>
 <g class="peixe peixe--2"><path d="M260 440c12-8 26-8 34 0-8 8-22 8-34 0zm34 0 8-7v14z" fill="#F7D38A"/></g>
 <!-- rótulos -->
-<g font-family="Bricolage Grotesque, system-ui, sans-serif" font-size="22" font-weight="700" fill="#1F2A18">
+<g class="rotulos" font-family="Bricolage Grotesque, system-ui, sans-serif" font-size="22" font-weight="700" fill="#1F2A18">
   <text x="150" y="420" fill="#fff">Mar</text>
   <text x="520" y="380">Praia</text>
   <path d="M640 248v-30" stroke="#1F2A18" stroke-width="1.5"/><text x="608" y="208">Dunas</text>

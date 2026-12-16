@@ -6,7 +6,7 @@ classe: home
 ---
 <section class="hero">
   <div class="hero__txt">
-    <h1>Entenda o meio ambiente, um desenho de cada vez.</h1>
+    <h1 class="hero__tit"><span>Entenda</span> <span>o</span> <span>meio</span> <span>ambiente,</span> <span>um</span> <span>desenho</span> <span>de</span> <span>cada</span> <span>vez.</span></h1>
     <div>
       <p>Aquaponia, hortas, ciclos da natureza e as leis ambientais explicadas com ilustrações simples, por um biólogo que trabalha no litoral de São Paulo desde 2017.</p>
       <div class="botoes">
@@ -17,6 +17,28 @@ classe: home
   </div>
   <div class="hero__cena">
     {% include svg/cena-litoral.svg %}
+  </div>
+</section>
+
+
+<section class="viagem" aria-labelledby="t-viagem">
+  <div class="viagem__in">
+    <div class="viagem__fig">
+      {% include svg/viagem-gota.svg %}
+    </div>
+    <div class="viagem__passos">
+      <h2 id="t-viagem">A viagem de uma gota</h2>
+      <p class="viagem__intro">Role a página e acompanhe o caminho da água no litoral, da nuvem ao mar e de volta.</p>
+      <ol>
+        <li data-passo="0"><h3>Nuvem</h3><p>O sol aquece o mar e a água evapora. O vapor sobe, esfria e forma nuvens que o vento empurra para o continente.</p></li>
+        <li data-passo="1"><h3>Chuva na serra</h3><p>A Serra do Mar funciona como uma barreira: o ar úmido é obrigado a subir, esfria ainda mais e vira chuva sobre as encostas.</p></li>
+        <li data-passo="2"><h3>Floresta</h3><p>A Mata Atlântica segura a chuva como uma esponja. A água infiltra no solo, abastece nascentes e o lençol freático e chega devagar aos rios.</p></li>
+        <li data-passo="3"><h3>Rio</h3><p>Os rios descem para a planície levando água, areia e nutrientes. É por isso que a mata das margens é protegida como APP.</p></li>
+        <li data-passo="4"><h3>Manguezal</h3><p>No estuário, a água doce encontra a salgada. O manguezal filtra o que vem do rio e vira berçário de peixes, caranguejos e camarões.</p></li>
+        <li data-passo="5"><h3>Mar, e tudo recomeça</h3><p>A gota chega ao oceano. Com o sol, ela evapora de novo e o ciclo da água continua, como acontece há milhões de anos.</p></li>
+      </ol>
+      <a class="btn btn--verde" href="{{ '/blog/paisagens-e-formas-de-relevo/' | relative_url }}">Explorar o mapa das paisagens</a>
+    </div>
   </div>
 </section>
 
