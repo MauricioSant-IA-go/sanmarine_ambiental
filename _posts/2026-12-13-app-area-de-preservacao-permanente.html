@@ -1,0 +1,100 @@
+---
+title: "APP: o que é Área de Preservação Permanente e qual a largura da faixa"
+description: "Rios, nascentes, lagoas, restingas, mangues e topos de morro: entenda as APPs do Código Florestal com desenhos e uma régua interativa para calcular a faixa do seu rio."
+categoria: Legislação ambiental
+leitura: 8
+image: /assets/img/capas/app.svg
+cta_titulo: "Seu terreno tem APP?"
+cta_texto: "Fazemos o laudo de caracterização da vegetação e o mapeamento das APPs do seu imóvel, com o que você precisa para regularizar, construir ou vender."
+---
+<p>Quem compra um terreno perto de um rio, de uma lagoa ou na beira da praia logo ouve falar em <strong>APP</strong>. A sigla quer dizer <strong>Área de Preservação Permanente</strong>: uma faixa de terra que a lei manda manter com vegetação nativa, mesmo dentro de propriedades particulares, porque ela protege a água, o solo e a fauna.</p>
+<p>As regras estão no <strong>Código Florestal</strong> (Lei federal nº 12.651, de 2012), principalmente no artigo 4º. A ideia é simples: a mata da beira do rio funciona como uma esponja e um filtro. Ela segura a terra que a chuva arrastaria, filtra a sujeira antes de chegar à água, sombreia o rio e serve de corredor para os bichos.</p>
+
+<h2>Calcule a faixa de APP do seu rio</h2>
+<p>Para rios e córregos, a largura da APP depende da largura do próprio rio, medida da borda da calha do leito regular. Arraste a régua:</p>
+
+<div class="regua">
+  <label for="largura-rio">Largura do rio (metros)</label>
+  <input type="range" id="largura-rio" min="1" max="800" value="8" step="1">
+  <output id="saida-app" for="largura-rio" aria-live="polite">Rio com 8 m de largura: APP de 30 m em cada margem.</output>
+  <svg viewBox="0 0 720 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Vista de cima do rio com as faixas de APP nas duas margens">
+    <rect width="720" height="220" fill="#E8D9B0"/>
+    <g fill="#C9B98A"><rect x="20" y="30" width="60" height="40" rx="4"/><rect x="620" y="140" width="70" height="50" rx="4"/></g>
+    <rect id="mata-1" x="270" y="0" width="70" height="220" fill="#4F7A34"/>
+    <rect id="mata-2" x="380" y="0" width="70" height="220" fill="#4F7A34"/>
+    <rect id="rio-agua" x="340" y="0" width="40" height="220" fill="#4C93BF"/>
+    <text id="cota-1" x="415" y="115" text-anchor="middle" font-family="Bricolage Grotesque, system-ui, sans-serif" font-size="16" font-weight="800" fill="#fff">30 m</text>
+    <text x="20" y="205" font-family="Bricolage Grotesque, system-ui, sans-serif" font-size="14" fill="#55604C">Desenho fora de escala</text>
+  </svg>
+</div>
+
+<table>
+  <thead><tr><th>Largura do rio</th><th>Faixa de APP em cada margem</th></tr></thead>
+  <tbody>
+    <tr><td>Menos de 10 m</td><td>30 m</td></tr>
+    <tr><td>De 10 a 50 m</td><td>50 m</td></tr>
+    <tr><td>De 50 a 200 m</td><td>100 m</td></tr>
+    <tr><td>De 200 a 600 m</td><td>200 m</td></tr>
+    <tr><td>Mais de 600 m</td><td>500 m</td></tr>
+  </tbody>
+</table>
+
+{% include anuncio.html %}
+
+<h2>Os outros tipos de APP</h2>
+<figure class="info">
+<svg viewBox="0 0 1000 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="app-t">
+<title id="app-t">Paisagem com os tipos de APP: nascente, lagoa, encosta, topo de morro, restinga e manguezal</title>
+<rect width="1000" height="420" fill="#E4F2F6"/>
+<path d="M0 230 140 90l90 70 110-120 150 150 80-40 120 90h310v180H0z" fill="#7E9F72"/>
+<path d="M98 132 140 90l40 32-20 20z" fill="#3E6A2A"/>
+<path d="M300 84 340 40l40 40-40 24z" fill="#3E6A2A"/>
+<path d="M0 260h1000v160H0z" fill="#C9B98A"/>
+<path d="M660 260c60 0 120 10 170 30l170 10v120H660z" fill="#E8D9B0"/>
+<path d="M880 300c40 4 80 6 120 6v114H820c30-40 40-80 60-120z" fill="#4C93BF"/>
+<ellipse cx="300" cy="320" rx="90" ry="34" fill="#4F7A34"/><ellipse cx="300" cy="320" rx="58" ry="20" fill="#4C93BF"/>
+<circle cx="520" cy="250" r="34" fill="#4F7A34"/><circle cx="520" cy="250" r="7" fill="#4C93BF"/>
+<path d="M520 257c-10 30 -40 50 -60 90" stroke="#4C93BF" stroke-width="5" fill="none"/>
+<path d="M230 160l110-120 90 90" stroke="#4F7A34" stroke-width="14" fill="none" stroke-linecap="round" opacity=".9"/>
+<g fill="#3F7A4A"><ellipse cx="850" cy="292" rx="22" ry="14"/><ellipse cx="880" cy="296" rx="18" ry="12"/><ellipse cx="910" cy="300" rx="20" ry="12"/></g>
+<g fill="#7C9A4B"><ellipse cx="700" cy="262" rx="18" ry="10"/><ellipse cx="740" cy="266" rx="20" ry="11"/><ellipse cx="780" cy="272" rx="16" ry="9"/></g>
+<g font-family="Bricolage Grotesque, system-ui, sans-serif" font-size="17" font-weight="700" fill="#1F2A18">
+<text x="356" y="40">Topo de morro</text>
+<text x="24" y="224" fill="#fff">Encosta acima de 45°</text>
+<text x="230" y="385">Lagoa: 50 a 100 m (rural)</text><text x="230" y="405" font-weight="500">ou 30 m (urbana)</text>
+<text x="470" y="200">Nascente: raio de 50 m</text>
+<text x="660" y="240">Restinga fixadora de dunas</text>
+<text x="800" y="380" fill="#fff">Manguezal inteiro</text>
+</g>
+</svg>
+<figcaption>Principais APPs do artigo 4º do Código Florestal. Ilustração: SanMarine Ambiental.</figcaption>
+</figure>
+
+<ul>
+  <li><strong>Nascentes e olhos d'água perenes:</strong> raio mínimo de 50 metros ao redor.</li>
+  <li><strong>Lagos e lagoas naturais:</strong> 100 metros na zona rural (50 metros se o espelho d'água tiver menos de 20 hectares) e 30 metros em zona urbana.</li>
+  <li><strong>Reservatórios artificiais</strong> de rios: a faixa definida na licença ambiental do empreendimento.</li>
+  <li><strong>Encostas</strong> com declividade maior que 45°.</li>
+  <li><strong>Topos de morros, montes e serras</strong> com altura mínima de 100 metros e inclinação média maior que 25°.</li>
+  <li><strong>Restingas</strong> quando fixam dunas ou estabilizam mangues.</li>
+  <li><strong>Manguezais</strong>, em toda a sua extensão.</li>
+  <li><strong>Bordas de tabuleiros e chapadas</strong>, áreas acima de 1.800 metros de altitude e <strong>veredas</strong>.</li>
+</ul>
+
+<h2>O que pode e o que não pode na APP</h2>
+<p>A regra geral é manter a vegetação nativa. Cortar a mata, aterrar, construir ou canalizar dentro da APP só é permitido em casos previstos na lei: <strong>utilidade pública</strong> (obras de saneamento, por exemplo), <strong>interesse social</strong> ou <strong>baixo impacto ambiental</strong> (como uma trilha, uma pequena ponte ou o acesso de pessoas e animais à água), sempre com autorização do órgão ambiental.</p>
+<p>Áreas que já estavam ocupadas antes de 22 de julho de 2008 em imóveis rurais podem ter regras de recomposição mais brandas, as chamadas <strong>áreas rurais consolidadas</strong>, que dependem do tamanho do imóvel e da inscrição no CAR (Cadastro Ambiental Rural).</p>
+
+<div class="caixa caixa--alerta">
+  <h3>No litoral, atenção dobrada</h3>
+  <p>Em Ilha Comprida e em boa parte do Litoral Sul de SP, além das APPs, vale a lei da <strong>Mata Atlântica</strong> (Lei nº 11.428/2006) e as regras das <strong>APAs</strong> (Áreas de Proteção Ambiental). Por isso, mesmo um lote urbano longe de rios pode ter vegetação de restinga protegida. O primeiro passo é sempre caracterizar a vegetação do terreno.</p>
+</div>
+
+<h2>Como saber se o meu terreno tem APP</h2>
+<ol class="passos">
+  <li><strong>Olhe o mapa.</strong> Imagens de satélite gratuitas (como Google Earth) já mostram rios, lagoas e nascentes próximos.</li>
+  <li><strong>Meça em campo.</strong> A distância é medida a partir da borda do leito regular do rio ou do nível máximo da lagoa, não do meio da água.</li>
+  <li><strong>Faça um levantamento técnico.</strong> Um laudo assinado por profissional habilitado (biólogo, engenheiro florestal ou agrônomo) identifica a APP, a vegetação e o que pode ser feito no imóvel.</li>
+</ol>
+
+<p class="meta">Este artigo é informativo e resume a Lei nº 12.651/2012. Para decisões sobre um imóvel, consulte o texto da lei, o órgão ambiental e um profissional habilitado.</p>

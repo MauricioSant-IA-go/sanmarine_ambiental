@@ -1,0 +1,29 @@
+---
+layout: default
+---
+<article class="artigo">
+  <header class="artigo__topo">
+    <a class="artigo__cat" href="{{ '/blog/' | relative_url }}#{{ page.categoria | slugify }}">{{ page.categoria }}</a>
+    <h1>{{ page.title }}</h1>
+    <p class="artigo__linha">{{ page.description }}</p>
+    <p class="meta">Por {{ site.responsavel.nome }}, biólogo. Publicado em {{ page.date | date: "%d/%m/%Y" }}, leitura de {{ page.leitura }} minutos.</p>
+  </header>
+  <div class="texto">
+{{ content }}
+  </div>
+  {% include anuncio.html %}
+  <section class="cta-servico">
+    <h2>{{ page.cta_titulo | default: "Precisa de ajuda com um caso real?" }}</h2>
+    <p>{{ page.cta_texto | default: "A SanMarine atende proprietários, empresas e produtores no Litoral Sul de SP e em todo o estado. Conte o que você precisa e respondemos com os próximos passos." }}</p>
+    {% include contato-botoes.html %}
+  </section>
+  <nav class="relacionados" aria-label="Outros artigos">
+    <h2>Continue aprendendo</h2>
+    <ul class="lista-artigos lista-artigos--curta">
+    {% assign outros = site.posts | where_exp: "p", "p.url != page.url" %}
+    {% for p in outros limit:3 %}
+      {% include cartao-artigo.html post=p %}
+    {% endfor %}
+    </ul>
+  </nav>
+</article>

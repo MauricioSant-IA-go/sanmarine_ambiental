@@ -1,0 +1,12 @@
+---
+layout: default
+---
+<article class="pagina">
+  <header class="pagina__topo">
+    <h1>{{ page.title }}</h1>
+    {% if page.atualizado %}<p class="meta">Atualizado em {{ page.atualizado }}</p>{% endif %}
+  </header>
+  <div class="texto">
+{{ content }}
+  </div>
+</article>

@@ -1,0 +1,33 @@
+<svg viewBox="0 0 1000 640" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="vg-t">
+<title id="vg-t">O caminho de uma gota de água: da nuvem para a serra, a floresta, o rio, o manguezal, o mar e de volta para a nuvem</title>
+<defs>
+  <linearGradient id="vg-ceu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#CFE7F1"/><stop offset="1" stop-color="#EEF6F1"/></linearGradient>
+  <linearGradient id="vg-mar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4C93BF"/><stop offset="1" stop-color="#1F5A84"/></linearGradient>
+  <radialGradient id="vg-gota-cor" cx=".35" cy=".35"><stop offset="0" stop-color="#E8F6FF"/><stop offset="1" stop-color="#3A8CC6"/></radialGradient>
+</defs>
+<rect width="1000" height="640" fill="url(#vg-ceu)"/>
+<circle cx="120" cy="110" r="50" fill="#F6D266"/>
+<!-- serra -->
+<path d="M560 420 700 170l80 90 90-160 130 200v120z" fill="#6F9364"/>
+<path d="M600 430 760 250l120 120 120-60v120z" fill="#4E7140"/>
+<!-- floresta na encosta -->
+<g fill="#3E6A2A"><circle cx="640" cy="388" r="22"/><circle cx="672" cy="372" r="24"/><circle cx="706" cy="388" r="22"/><circle cx="740" cy="372" r="20"/><circle cx="772" cy="392" r="24"/><circle cx="806" cy="380" r="20"/><circle cx="840" cy="396" r="22"/></g>
+<!-- planície -->
+<path d="M0 470c120-10 220-20 320-40 120-20 240-20 400-10l280 20v200H0z" fill="#D9C99A"/>
+<path d="M0 520c160-8 300-30 440-50" stroke="#B9A473" stroke-width="2" fill="none"/>
+<!-- mar -->
+<path d="M0 440h300c-30 40-80 80-140 110-60 30-110 40-160 40z" fill="url(#vg-mar)"/>
+<!-- rio -->
+<path d="M820 410c-60 30-80 60-160 70-90 12-150 0-230 10-60 8-100 0-160 -20" stroke="#5DA0CB" stroke-width="16" fill="none" stroke-linecap="round"/>
+<!-- manguezal -->
+<g><g stroke="#6B4F32" stroke-width="3" fill="none"><path d="M330 470c-8 6-12 12-16 22M330 470c8 6 12 12 16 22M380 476c-8 6-12 12-16 22M380 476c8 6 12 12 16 22"/></g><ellipse cx="330" cy="452" rx="30" ry="20" fill="#3F7A4A"/><ellipse cx="380" cy="458" rx="28" ry="18" fill="#4D8C57"/></g>
+<!-- nuvem -->
+<g id="vg-nuvem"><ellipse cx="760" cy="110" rx="90" ry="34" fill="#fff"/><ellipse cx="810" cy="88" rx="60" ry="38" fill="#fff"/><ellipse cx="710" cy="96" rx="44" ry="26" fill="#fff"/></g>
+<!-- caminho da gota (ciclo) -->
+<path id="vg-caminho" d="M760 140C770 200 790 250 800 300S830 380 820 410C760 440 720 470 660 480S500 480 430 490S360 480 330 470C260 470 200 470 150 470C130 400 160 330 210 270S400 150 560 120S720 100 760 140" fill="none" stroke="#2D6E9E" stroke-width="3" stroke-dasharray="4 10" opacity=".55"/>
+<path id="vg-rastro" d="M760 140C770 200 790 250 800 300S830 380 820 410C760 440 720 470 660 480S500 480 430 490S360 480 330 470C260 470 200 470 150 470C130 400 160 330 210 270S400 150 560 120S720 100 760 140" fill="none" stroke="#2D6E9E" stroke-width="5" stroke-linecap="round"/>
+<g id="vg-gota" transform="translate(760 140)"><g transform="scale(1.6)"><path d="M0-22C8-10 14-2 14 6a14 14 0 0 1-28 0c0-8 6-16 14-28z" fill="url(#vg-gota-cor)" stroke="#1F5A84" stroke-width="2"/><circle cx="-4" cy="4" r="2" fill="#1F2A18"/><circle cx="5" cy="4" r="2" fill="#1F2A18"/><path d="M-4 10q4 4 8 0" stroke="#1F2A18" stroke-width="1.6" fill="none"/></g></g>
+<g font-family="Bricolage Grotesque, system-ui, sans-serif" font-size="18" font-weight="800" fill="#1F2A18">
+  <text x="850" y="70">Nuvem</text><text x="880" y="240" fill="#fff">Serra</text><text x="640" y="350" fill="#fff">Floresta</text><text x="560" y="530">Rio</text><text x="300" y="530">Manguezal</text><text x="60" y="530" fill="#fff">Mar</text><text x="140" y="250" fill="#2D6E9E">evaporação</text>
+</g>
+</svg>

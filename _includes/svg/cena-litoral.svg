@@ -1,0 +1,79 @@
+<svg viewBox="0 0 1600 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="cena-t cena-d">
+<title id="cena-t">Perfil do litoral, do mar à Serra do Mar</title>
+<desc id="cena-d">Ilustração em corte mostrando mar, praia, dunas, restinga, floresta de restinga, manguezal no estuário e a Serra do Mar ao fundo, com o ciclo da água: evaporação sobre o mar, nuvens e chuva na serra.</desc>
+<defs>
+  <linearGradient id="c-mar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4C93BF"/><stop offset="1" stop-color="#1F5A84"/></linearGradient>
+  <linearGradient id="c-solo" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1600" y2="0"><stop offset=".3" stop-color="#E8D9B0"/><stop offset=".42" stop-color="#DCC998"/><stop offset=".55" stop-color="#B9A473"/><stop offset=".8" stop-color="#8C7A52"/></linearGradient>
+  <linearGradient id="c-serra" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7E9F72"/><stop offset="1" stop-color="#4E7140"/></linearGradient>
+  <symbol id="c-tufo" viewBox="0 0 30 20"><path d="M2 20C6 10 8 6 9 2M10 20c1-8 4-12 8-17M16 20c2-6 6-9 12-11M6 20c-1-5-3-8-6-10" stroke="#6E8B3D" stroke-width="2.4" fill="none" stroke-linecap="round"/></symbol>
+  <symbol id="c-arbusto" viewBox="0 0 60 40"><ellipse cx="18" cy="26" rx="17" ry="13" fill="#7C9A4B"/><ellipse cx="38" cy="22" rx="20" ry="16" fill="#8FAE57"/><ellipse cx="30" cy="30" rx="16" ry="10" fill="#6C8A3E"/></symbol>
+  <symbol id="c-arvore" viewBox="0 0 80 110"><rect x="36" y="60" width="8" height="50" fill="#6B4F32"/><ellipse cx="40" cy="42" rx="34" ry="30" fill="#4F7A34"/><ellipse cx="28" cy="34" rx="18" ry="16" fill="#5E8C3E"/><ellipse cx="54" cy="48" rx="16" ry="12" fill="#466E2E"/></symbol>
+  <symbol id="c-alta" viewBox="0 0 90 170"><rect x="41" y="70" width="9" height="100" fill="#5C4229"/><ellipse cx="45" cy="50" rx="40" ry="44" fill="#3E6A2A"/><ellipse cx="30" cy="38" rx="20" ry="20" fill="#4F7D35"/><ellipse cx="62" cy="58" rx="18" ry="15" fill="#355D23"/></symbol>
+  <symbol id="c-mangue" viewBox="0 0 90 100"><path d="M45 55v25M45 70c-10 6-18 14-24 30M45 70c10 6 18 14 24 30M45 75c-4 8-6 16-8 25M45 75c4 8 6 16 8 25" stroke="#6B4F32" stroke-width="3.5" fill="none" stroke-linecap="round"/><ellipse cx="45" cy="40" rx="38" ry="26" fill="#3F7A4A"/><ellipse cx="33" cy="33" rx="18" ry="13" fill="#4D8C57"/></symbol>
+</defs>
+<!-- céu -->
+<rect width="1600" height="560" fill="#E4F2F6"/>
+<g class="px" data-px="0.2">
+<circle cx="250" cy="95" r="46" fill="#F6D266"/>
+<circle cx="250" cy="95" r="62" fill="#F6D266" opacity=".25"/>
+</g><g class="px" data-px="0.08">
+<!-- serra ao fundo -->
+<path d="M1020 330 1150 170l70 60 90-140 110 120 60-50 120 130v110H1020z" fill="url(#c-serra)"/>
+<path d="M1310 90l34 38-20-4-14 18-10-20-18 6z" fill="#E9F1E3" opacity=".7"/>
+</g><g class="px" data-px="0.14">
+<!-- nuvens -->
+<g class="nuvem"><g fill="#fff"><ellipse cx="760" cy="95" rx="70" ry="26"/><ellipse cx="805" cy="78" rx="48" ry="30"/><ellipse cx="720" cy="84" rx="36" ry="22"/></g></g>
+<g class="nuvem" style="animation-duration:55s"><g fill="#fff"><ellipse cx="1380" cy="70" rx="80" ry="28"/><ellipse cx="1425" cy="52" rx="52" ry="30"/><ellipse cx="1335" cy="60" rx="40" ry="22"/></g>
+  <g stroke="#7FB2D3" stroke-width="3" stroke-linecap="round"><path class="chuva" d="M1340 105l-14 60M1370 108l-14 60M1400 106l-14 60M1430 104l-14 60M1460 100l-14 60"/></g></g>
+</g>
+<!-- evaporação -->
+<g stroke="#8BBBD8" stroke-width="3" fill="none" stroke-linecap="round">
+  <path class="sobe" d="M120 270c-8-14 8-24 0-38s8-24 0-38"/>
+  <path class="sobe" style="animation-delay:-1.3s" d="M220 270c-8-14 8-24 0-38s8-24 0-38"/>
+  <path class="sobe" style="animation-delay:-2.6s" d="M320 270c-8-14 8-24 0-38s8-24 0-38"/>
+</g>
+<!-- mar (fica atrás do terreno; o fundo do mar é coberto pelo solo) -->
+<rect x="0" y="310" width="620" height="250" fill="url(#c-mar)"/>
+<g class="onda"><path d="M-40 312q30-12 60 0t60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0" stroke="#BFDDEB" stroke-width="4" fill="none"/></g>
+<g class="onda onda--2"><path d="M-20 350q30-10 60 0t60 0 60 0 60 0 60 0 60 0 60 0" stroke="#8BBBD8" stroke-width="3" fill="none"/></g>
+<!-- rio descendo da serra -->
+<path d="M1560 300c-40 14-80 18-120 22" stroke="#5DA0CB" stroke-width="10" fill="none" stroke-linecap="round"/>
+<!-- terreno em corte -->
+<path d="M0 520C160 505 330 460 470 314c30-8 60-10 90-14 30-10 50-32 80-32 34 0 50 26 80 28 30 2 40-6 60-6h420c20 0 20 18 40 18h410V560H0z" fill="url(#c-solo)"/>
+<path d="M0 548C200 540 380 500 520 420c200-30 500-40 1080-30" stroke="#5DA0CB" stroke-width="2.5" stroke-dasharray="10 8" fill="none" opacity=".8"/>
+<!-- estuário -->
+<path d="M1170 318h430v34h-430c10-12 10-22 0-34z" fill="#5DA0CB"/>
+<path d="M1200 334h300" stroke="#BFDDEB" stroke-width="3" class="fluxo" fill="none"/>
+<path d="M455 318c30-4 60-8 92-14" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" opacity=".85"/>
+<g class="px" data-px="-0.05">
+<!-- vegetação de dunas -->
+<g><use href="#c-tufo" x="590" y="282" width="34" height="22"/><use href="#c-tufo" x="628" y="252" width="30" height="20"/><use href="#c-tufo" x="672" y="258" width="34" height="22"/><use href="#c-tufo" x="712" y="282" width="28" height="18"/></g>
+<!-- restinga arbustiva -->
+<g class="balanca"><use href="#c-arbusto" x="760" y="258" width="70" height="46"/><use href="#c-arbusto" x="820" y="250" width="80" height="52"/><use href="#c-arbusto" x="892" y="254" width="70" height="48"/></g>
+<!-- floresta de restinga -->
+<use href="#c-arvore" x="960" y="196" width="76" height="106"/>
+<use href="#c-arvore" x="1012" y="180" width="86" height="122"/>
+<use href="#c-alta" x="1070" y="130" width="92" height="172"/>
+<use href="#c-arvore" x="1128" y="184" width="80" height="118"/>
+<!-- manguezal -->
+<use href="#c-mangue" x="1190" y="258" width="88" height="96"/>
+<use href="#c-mangue" x="1268" y="266" width="80" height="88"/>
+<use href="#c-mangue" x="1340" y="260" width="84" height="92"/>
+</g>
+<!-- garça -->
+<g transform="translate(1470 290)"><path d="M0 0c6-14 18-16 22-10 2 4-2 8-8 10l-2 16" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/><ellipse cx="4" cy="20" rx="14" ry="8" fill="#fff"/><path d="M0 26v18M8 26v18" stroke="#555" stroke-width="2"/><path d="M22-10l10 2" stroke="#E2A93B" stroke-width="3"/></g>
+<!-- peixes no mar -->
+<g class="peixe"><path d="M120 380c14-10 30-10 40 0-10 10-26 10-40 0zm40 0 10-8v16z" fill="#F2B544"/></g>
+<g class="peixe peixe--2"><path d="M260 440c12-8 26-8 34 0-8 8-22 8-34 0zm34 0 8-7v14z" fill="#F7D38A"/></g>
+<!-- rótulos -->
+<g class="rotulos" font-family="Bricolage Grotesque, system-ui, sans-serif" font-size="22" font-weight="700" fill="#1F2A18">
+  <text x="150" y="420" fill="#fff">Mar</text>
+  <text x="520" y="380">Praia</text>
+  <path d="M640 248v-30" stroke="#1F2A18" stroke-width="1.5"/><text x="608" y="208">Dunas</text>
+  <path d="M860 248v-44" stroke="#1F2A18" stroke-width="1.5"/><text x="816" y="196">Restinga</text>
+  <path d="M1060 150v-28" stroke="#1F2A18" stroke-width="1.5"/><text x="930" y="112">Floresta de restinga</text>
+  <text x="1236" y="390" fill="#fff">Manguezal</text>
+  <text x="1390" y="250" fill="#fff">Serra do Mar</text>
+  <g font-size="17" font-weight="500" fill="#2D6E9E"><text x="80" y="185">evaporação</text><text x="700" y="470" fill="#1F4F73">lençol freático</text><text x="1470" y="150">chuva</text><text x="1500" y="290" fill="#fff">rio</text></g>
+</g>
+</svg>
