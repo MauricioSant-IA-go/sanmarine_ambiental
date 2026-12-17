@@ -10,6 +10,7 @@
       <a href="{{ '/blog/' | relative_url }}"{% if page.url contains '/blog/' %} aria-current="page"{% endif %}>Artigos</a>
       <a href="{{ '/#servicos' | relative_url }}">Serviços</a>
       <a href="{{ '/sobre/' | relative_url }}"{% if page.url == '/sobre/' %} aria-current="page"{% endif %}>Sobre</a>
+      <a href="{{ '/contato/' | relative_url }}"{% if page.url == '/contato/' %} aria-current="page"{% endif %}>Contato</a>
       <a class="menu__cta" href="https://wa.me/{{ site.contato.whatsapp }}?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20SanMarine" target="_blank" rel="noopener">Falar no WhatsApp</a>
     </nav>
   </div>

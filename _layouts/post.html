@@ -11,6 +11,13 @@ layout: default
   <div class="texto">
 {{ content }}
   </div>
+  <aside class="autor">
+    <img src="{{ '/assets/img/marca-96.png' | relative_url }}" alt="" width="64" height="64">
+    <div>
+      <p class="autor__nome">{{ site.responsavel.nome }}</p>
+      <p>Biólogo ({{ site.responsavel.registro }}), fundador da SanMarine Ambiental. Trabalha desde 2017 com licenciamento ambiental, vegetação de restinga e aquicultura no Litoral Sul de São Paulo. <a href="{{ '/sobre/' | relative_url }}">Saiba mais</a>.</p>
+    </div>
+  </aside>
   {% include anuncio.html %}
   <section class="cta-servico">
     <h2>{{ page.cta_titulo | default: "Precisa de ajuda com um caso real?" }}</h2>
