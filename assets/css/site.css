@@ -242,3 +242,11 @@ p{margin:0 0 1.1em}
   .viagem__passos li{opacity:1}
 }
 .faixa--mata .secao__topo p{color:#C8D4BC}
+.autor{max-width:var(--medida);margin:3rem auto 0;display:flex;gap:1rem;align-items:flex-start;padding:1.2rem 1.4rem;background:var(--papel);border:1px solid var(--linha);border-radius:14px}
+.autor img{flex:none;border-radius:50%}
+.autor p{margin:0;font-size:.95rem}
+.autor .autor__nome{font:700 1.05rem var(--f-tit);color:var(--mata);margin-bottom:.2rem}
+.contato-grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin:1.5rem 0}
+.contato-grade>div{background:var(--papel);border:1px solid var(--linha);border-radius:14px;padding:1.2rem}
+.contato-grade h2{font-size:1.1rem;margin:0 0 .4rem}
+.contato-grade p{margin:0 0 .8rem}
